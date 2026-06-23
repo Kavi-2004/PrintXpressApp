@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PrintXpressApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+    </style>
+
+    <style name="Theme.PrintXpressApp" parent="Base.Theme.PrintXpressApp" />
+
+    <!-- මෙය භාවිතා කර Bottom Navigation එකේ Active Highlight එක ඉවත් කරනවා -->
+    <style name="ThemeOverlay.App.BottomNavigation" parent="">
+        <item name="colorSecondaryContainer">@android:color/transparent</item>
+    </style>
+</resources>
